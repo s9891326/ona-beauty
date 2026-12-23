@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 220">
+<defs><clipPath id="flower-clip"><path d="M14 210 V92 C14 38 36 8 60 8 C84 8 106 38 106 92 V210 Q60 222 14 210 Z"/></clipPath></defs>
+<g clip-path="url(#flower-clip)">
+<rect width="120" height="220" style="fill:var(--polish, #B9A3D0)"/>
+<g transform="translate(66 70) scale(1.15) rotate(8)"><g fill="#FFFFFF"><ellipse cy="-13" rx="9" ry="12"/><ellipse cy="-13" rx="9" ry="12" transform="rotate(72)"/><ellipse cy="-13" rx="9" ry="12" transform="rotate(144)"/><ellipse cy="-13" rx="9" ry="12" transform="rotate(216)"/><ellipse cy="-13" rx="9" ry="12" transform="rotate(288)"/></g><circle r="7.5" fill="#D9B45B"/><circle cx="-2" cy="-2" r="2.5" fill="#FFFFFF" opacity=".6"/></g>
+<g transform="translate(44 136) scale(.85) rotate(-20)"><g fill="#FFFFFF"><ellipse cy="-13" rx="9" ry="12"/><ellipse cy="-13" rx="9" ry="12" transform="rotate(72)"/><ellipse cy="-13" rx="9" ry="12" transform="rotate(144)"/><ellipse cy="-13" rx="9" ry="12" transform="rotate(216)"/><ellipse cy="-13" rx="9" ry="12" transform="rotate(288)"/></g><circle r="7.5" fill="#D9B45B"/><circle cx="-2" cy="-2" r="2.5" fill="#FFFFFF" opacity=".6"/></g>
+<g transform="translate(82 172) scale(1) rotate(30)"><g fill="#FFFFFF"><ellipse cy="-13" rx="9" ry="12"/><ellipse cy="-13" rx="9" ry="12" transform="rotate(72)"/><ellipse cy="-13" rx="9" ry="12" transform="rotate(144)"/><ellipse cy="-13" rx="9" ry="12" transform="rotate(216)"/><ellipse cy="-13" rx="9" ry="12" transform="rotate(288)"/></g><circle r="7.5" fill="#D9B45B"/><circle cx="-2" cy="-2" r="2.5" fill="#FFFFFF" opacity=".6"/></g>
+<g fill="#FFFFFF"><circle cx="86" cy="118" r="3.5"/><circle cx="40" cy="186" r="3"/><circle cx="52" cy="38" r="2.5"/></g>
+<path d="M106 92V222H95V96C95 60 84 30 66 8C91 14 106 46 106 92Z" fill="#2B1B33" opacity=".17"/>
+<path d="M29 182V96C29 68 36 47 47 35" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+<path d="M29 197v1" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+</g>
+</svg>

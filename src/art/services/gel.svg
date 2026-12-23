@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280">
+<ellipse cx="180" cy="258" rx="164" ry="8" fill="#2B1B33" opacity=".08"/>
+<!-- lamp: back shell, side wall, front face -->
+<path d="M52 250V172C52 98 96 62 158 62H190C252 62 290 102 290 170V232L262 250Z" fill="#CBBFDA"/>
+<path d="M38 250V180C38 108 88 74 146 74C206 74 254 108 254 180V250Z" fill="#F3EFF6"/>
+<path d="M146 74L158 62H190C228 62 258 77 274 104L242 108C220 86 186 74 146 74Z" fill="#FFFFFF"/>
+<path d="M68 250V190C68 144 102 118 146 118C192 118 224 144 224 190V250Z" fill="#2B1B33"/>
+<path d="M80 250V194C80 156 108 132 146 132C186 132 212 156 212 194V250Z" fill="#6E54A0"/>
+<path d="M94 250L112 158C132 146 162 146 180 158L198 250Z" fill="#A98FD8"/>
+<path d="M114 250L130 158H162L178 250Z" fill="#C9B6E8"/>
+<g fill="#FFFFFF"><rect x="106" y="142" width="18" height="6" rx="3"/><rect x="137" y="138" width="18" height="6" rx="3"/><rect x="168" y="142" width="18" height="6" rx="3"/></g>
+<path d="M68 236H224L232 250H60Z" fill="#DDD3E8"/>
+<rect x="34" y="248" width="224" height="14" rx="7" fill="#DDD3E8"/>
+<rect x="120" y="90" width="52" height="14" rx="7" fill="#2B1B33"/><circle cx="131" cy="97" r="3" fill="#C9B6E8"/><circle cx="146" cy="97" r="3" fill="#C9B6E8"/><circle cx="161" cy="97" r="3" fill="#6E54A0"/>
+<path d="M56 164C62 128 84 104 112 94" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+<!-- open bottle -->
+<rect x="263" y="196" width="66" height="66" rx="18" style="fill:var(--polish, #B9A3D0)"/>
+<path d="M311 196C324 198 329 206 329 214V244C329 254 323 261 312 262Z" style="fill:var(--polish-dark, #8A72A8)"/>
+<rect x="271" y="206" width="9" height="44" rx="4.5" fill="#FFFFFF" opacity=".5"/>
+<ellipse cx="296" cy="182" rx="12" ry="3.5" fill="#2B1B33"/>
+<!-- brush resting in the open neck -->
+<g transform="translate(322 134) rotate(28)">
+<rect x="-3" y="0" width="6" height="42" fill="#DDD3E8"/>
+<path d="M-7 40H7L9 56Q0 66 -9 56Z" style="fill:var(--polish, #B9A3D0)"/>
+<rect x="-15" y="-54" width="30" height="58" rx="9" fill="#2B1B33"/>
+<rect x="-9" y="-47" width="6" height="42" rx="3" fill="#FFFFFF" opacity=".35"/>
+</g>
+<!-- neck front hides the bristles -->
+<rect x="280" y="182" width="32" height="18" rx="4" fill="#D9B45B"/>
+<rect x="300" y="182" width="12" height="18" rx="3" fill="#B08A35"/>
+</svg>

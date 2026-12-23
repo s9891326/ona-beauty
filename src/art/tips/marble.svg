@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 220">
+<defs><clipPath id="marble-clip"><path d="M14 210 V92 C14 38 36 8 60 8 C84 8 106 38 106 92 V210 Q60 222 14 210 Z"/></clipPath></defs>
+<g clip-path="url(#marble-clip)">
+<rect width="120" height="220" style="fill:var(--polish, #B9A3D0)"/>
+<path d="M0 150C30 138 26 104 54 92C82 80 70 44 96 30C106 25 114 26 120 22V84C98 84 100 112 76 124C50 137 62 164 36 176C22 183 8 180 0 190Z" style="fill:var(--polish-light, #DDD0EA)"/>
+<path d="M0 162C34 152 28 116 58 104C86 92 76 58 98 46C106 41 114 44 120 40C112 54 100 52 94 66C86 86 98 94 70 108C44 122 52 150 30 162C18 169 8 164 0 174Z" fill="#FFFFFF"/>
+<path d="M0 50C18 42 22 66 44 58C58 52 56 32 70 14C60 44 68 58 46 72C24 84 16 66 0 78Z" style="fill:var(--polish-light, #DDD0EA)"/>
+<path d="M120 110C100 116 108 140 88 150C68 160 74 186 52 196C40 202 44 214 40 222H76C76 200 100 204 100 182C100 162 112 156 120 152Z" style="fill:var(--polish-light, #DDD0EA)"/>
+<path d="M120 122C106 128 112 144 94 156C76 168 82 188 62 200C54 205 58 214 56 222C68 206 90 196 90 176C92 158 108 148 120 134Z" fill="#FFFFFF"/>
+<path d="M14 210C26 194 46 206 56 180C66 154 90 150 98 122C100 146 78 160 70 184C62 208 40 208 34 222H14Z" style="fill:var(--polish-dark, #8A72A8)" opacity=".7"/>
+<g fill="none" stroke="#D9B45B" stroke-linecap="round"><path d="M14 170C38 158 34 122 60 110C86 98 74 66 108 44" stroke-width="2.6"/><path d="M60 110C76 116 82 130 100 128" stroke-width="1.6"/><path d="M58 210C62 190 84 190 86 170C90 152 100 150 108 138" stroke-width="2"/></g>
+<path d="M106 92V222H95V96C95 60 84 30 66 8C91 14 106 46 106 92Z" fill="#2B1B33" opacity=".17"/>
+<path d="M29 182V96C29 68 36 47 47 35" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+<path d="M29 197v1" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+</g>
+</svg>

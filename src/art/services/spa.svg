@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280">
+<ellipse cx="180" cy="258" rx="170" ry="9" fill="#2B1B33" opacity=".08"/>
+<!-- steam -->
+<g fill="#BFDDE8">
+<path d="M122 112C100 90 142 76 124 52C116 40 122 28 134 20C130 34 140 40 147 50C162 74 124 88 137 110Q130 118 122 112Z"/>
+<path d="M162 108C146 80 190 68 170 40C164 30 166 18 178 8C176 22 186 28 193 38C212 68 168 80 178 108Q170 114 162 108Z" opacity=".75"/>
+<path d="M206 112C192 94 224 82 212 62C207 53 210 44 219 38C218 48 225 52 230 60C242 82 210 92 218 112Q212 118 206 112Z"/>
+</g>
+<!-- tub -->
+<path d="M66 140L84 236C92 268 250 268 258 236L276 140Z" fill="#C9976B"/>
+<path d="M214 160L276 140L258 236C254 250 232 257 214 259Z" fill="#A8774F"/>
+<path d="M96 160L108 254M134 172L140 260M172 176V261M210 172L204 260M246 160L234 253" stroke="#8C5F3E" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M70 162C100 188 242 188 272 162L269 178C236 204 106 204 73 178Z" fill="#B08A35"/>
+<path d="M80 216C110 240 232 240 262 216L259 231C228 256 114 256 83 231Z" fill="#B08A35"/>
+<ellipse cx="171" cy="140" rx="108" ry="33" fill="#E2B98F"/>
+<ellipse cx="171" cy="140" rx="95" ry="25" fill="#8C5F3E"/>
+<path d="M80 147C86 132 124 122 171 122S256 132 262 147C252 160 216 167 171 167S90 160 80 147Z" fill="#BFDDE8"/>
+<path d="M98 146C106 138 126 133 146 132M196 160C214 158 230 154 240 150" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+<g style="fill:var(--polish, #B9A3D0)"><path d="M120 148c8-11 26-10 28-1-6 9-22 10-28 1z"/><path d="M184 138c4-10 22-12 27-3-4 9-20 12-27 3z"/><path d="M168 157c10-8 24-4 25 3-8 7-22 5-25-3z"/></g>
+<g style="fill:var(--polish-light, #DDD0EA)"><path d="M214 151c6-8 20-8 23 0-6 7-18 7-23 0z"/><path d="M142 137c5-7 18-7 20 0-5 6-16 6-20 0z"/></g>
+<path d="M80 168L92 232" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".35"/>
+<!-- essential oil -->
+<rect x="28" y="188" width="44" height="66" rx="11" fill="#6E9C86"/>
+<path d="M58 188C68 189 72 195 72 201V242C72 249 67 254 58 254Z" fill="#557D6B"/>
+<rect x="28" y="208" width="44" height="28" fill="#F3EFF6"/><path d="M50 214c-9 8-9 15 0 17 9-2 9-9 0-17z" fill="#6E9C86"/>
+<rect x="39" y="176" width="22" height="14" rx="3" fill="#D9B45B"/><rect x="43" y="162" width="14" height="18" rx="7" fill="#2B1B33"/>
+<rect x="34" y="194" width="6" height="12" rx="3" fill="#FFFFFF" opacity=".5"/>
+<!-- rolled towels -->
+<g>
+<rect x="262" y="218" width="82" height="42" rx="12" style="fill:var(--polish-light, #DDD0EA)"/>
+<ellipse cx="276" cy="239" rx="17" ry="21" fill="#FFFFFF"/><path d="M276 239c5-2 6 7-1 8-9 0-10-16 1-17 13 0 13 25-2 25" fill="none" stroke="#CBBFDA" stroke-width="3" stroke-linecap="round"/>
+<rect x="272" y="180" width="70" height="38" rx="11" fill="#F3DCCB"/>
+<ellipse cx="285" cy="199" rx="15" ry="19" fill="#FFF3EA"/><path d="M285 199c5-2 5 6-1 7-8 0-9-14 1-15 11 0 11 22-2 22" fill="none" stroke="#D9B49E" stroke-width="3" stroke-linecap="round"/>
+</g>
+</svg>

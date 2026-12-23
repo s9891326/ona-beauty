@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 220">
+<defs><clipPath id="french-clip"><path d="M14 210 V92 C14 38 36 8 60 8 C84 8 106 38 106 92 V210 Q60 222 14 210 Z"/></clipPath></defs>
+<g clip-path="url(#french-clip)">
+<rect width="120" height="220" style="fill:#F3DCCB"/>
+<path d="M0 0H120V46Q60 134 0 46Z" style="fill:var(--polish, #B9A3D0)"/>
+<path d="M0 46Q60 134 120 46" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".8"/>
+<path d="M106 92V222H95V96C95 60 84 30 66 8C91 14 106 46 106 92Z" fill="#2B1B33" opacity=".17"/>
+<path d="M29 182V96C29 68 36 47 47 35" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+<path d="M29 197v1" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+</g>
+</svg>

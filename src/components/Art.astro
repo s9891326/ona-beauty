@@ -1,0 +1,8 @@
+---
+// 把 src/art 底下的 SVG 直接嵌進頁面，顏色才能跟著 CSS 變數變
+const { name, label } = Astro.props;
+const files = import.meta.glob('../art/**/*.svg', { query: '?raw', import: 'default', eager: true });
+const svg = files[`../art/${name}.svg`];
+if (!svg) throw new Error(`找不到插圖 ${name}`);
+---
+<span class="art" role={label ? 'img' : undefined} aria-label={label} aria-hidden={label ? undefined : 'true'} set:html={svg.replace(/<\?xml[^>]*>/, '').replace(/<!--[\s\S]*?-->/g, '')} />

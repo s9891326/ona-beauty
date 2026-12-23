@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280">
+<ellipse cx="180" cy="256" rx="166" ry="9" fill="#2B1B33" opacity=".08"/>
+<!-- nail file -->
+<g transform="translate(78 142) rotate(16)">
+<rect x="-25" y="-120" width="50" height="234" rx="25" style="fill:var(--polish-dark, #8A72A8)"/>
+<rect x="-25" y="-120" width="42" height="234" rx="21" style="fill:var(--polish, #B9A3D0)"/>
+<rect x="-25" y="-8" width="50" height="10" fill="#F3EFF6"/>
+<rect x="-15" y="-102" width="8" height="78" rx="4" fill="#FFFFFF" opacity=".5"/>
+<g fill="#FFFFFF" opacity=".45"><circle cx="-6" cy="24" r="2"/><circle cx="8" cy="38" r="2"/><circle cx="-10" cy="52" r="2"/><circle cx="4" cy="68" r="2"/><circle cx="-8" cy="86" r="2"/><circle cx="10" cy="80" r="2"/></g>
+</g>
+<!-- foil wraps -->
+<g transform="translate(172 148) rotate(-8)">
+<path d="M-34 -58L-22 -64L-8 -58L8 -66L22 -58L36 -62L40 52L28 60L12 54L-4 62L-20 54L-34 58Z" fill="#B9B5C6"/>
+<path d="M-34 -58L-22 -64L-8 -58L-12 58L-20 54L-34 58Z" fill="#E4E1EC"/>
+<path d="M8 -66L22 -58L14 54L-4 62Z" fill="#D2CEDD"/>
+<rect x="-22" y="-24" width="48" height="46" rx="10" fill="#FFFFFF"/><rect x="-16" y="-18" width="36" height="34" rx="8" style="fill:var(--polish-light, #DDD0EA)"/>
+<path d="M-28 -52L-26 -32M22 -46L30 -20" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g transform="translate(258 164) rotate(12)">
+<path d="M-32 -62L-18 -54L-4 -64L10 -56L24 -62L34 -54L30 58L16 52L2 62L-14 54L-30 60Z" fill="#B9B5C6"/>
+<path d="M-32 -62L-18 -54L-4 -64L-14 54L-30 60Z" fill="#E4E1EC"/>
+<path d="M10 -56L24 -62L16 52L2 62Z" fill="#D2CEDD"/>
+<path d="M30 58L2 62L-6 30L32 14Z" fill="#F3EFF6"/>
+<path d="M-24 -46L-26 -18M18 -46L16 -24" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</g>
+<!-- cotton pads stack -->
+<g>
+<ellipse cx="180" cy="242" rx="54" ry="20" fill="#CBBFDA"/><ellipse cx="180" cy="235" rx="54" ry="20" fill="#FFFFFF"/>
+<ellipse cx="174" cy="226" rx="54" ry="20" fill="#CBBFDA"/><ellipse cx="174" cy="219" rx="54" ry="20" fill="#FFFFFF"/>
+<ellipse cx="182" cy="210" rx="54" ry="20" fill="#CBBFDA"/><ellipse cx="182" cy="203" rx="54" ry="20" fill="#FFFFFF"/>
+<ellipse cx="182" cy="203" rx="42" ry="13" fill="none" stroke="#DDD3E8" stroke-width="3" stroke-dasharray="3 6" stroke-linecap="round"/>
+</g>
+<!-- nail brush -->
+<g transform="translate(292 224)">
+<path d="M-48 2H48L52 34H-52Z" fill="#F3DCCB"/>
+<path d="M-40 6L-43 33M-27 6L-29 33M-13 6L-14 33M0 6V33M13 6L14 33M27 6L29 33M40 6L43 33" stroke="#D9B49E" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M-28 -16C-28 -46 28 -46 28 -16H16C16 -30 -16 -30 -16 -16Z" style="fill:var(--polish-dark, #8A72A8)"/>
+<rect x="-52" y="-20" width="104" height="28" rx="12" style="fill:var(--polish, #B9A3D0)"/>
+<rect x="-42" y="-14" width="50" height="7" rx="3.5" fill="#FFFFFF" opacity=".5"/>
+</g>
+</svg>
