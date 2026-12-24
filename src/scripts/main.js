@@ -1,17 +1,17 @@
-import { hours, booking, shop } from '../data/shop.js';
+import { hours, booking, shop, stylePlans } from '../data/shop.js';
 import { buildDays, openStatus, lineMessage, dayLabel, weekday, taipeiNow, WEEKDAYS } from './schedule.js';
 
 const $ = (id) => document.getElementById(id);
 const demo = new URLSearchParams(location.search).has('demo');
-const state = { color: null, style: null, date: null, time: null, days: [] };
+const state = { color: null, style: null, plan: 'picked', date: null, time: null, days: [] };
 
 /* 單選群組：點選，或用方向鍵移動 */
 function radios(group, onPick) {
   const items = [...group.querySelectorAll('[role=radio]')];
   const pick = (el, focus) => {
     items.forEach((x) => { x.setAttribute('aria-checked', String(x === el)); x.tabIndex = x === el ? 0 : -1; });
-    if (focus) el.focus();
     onPick(el);
+    if (focus) el.focus();
   };
   group.addEventListener('click', (e) => { const el = e.target.closest('[role=radio]'); if (el) pick(el); });
   group.addEventListener('keydown', (e) => {
@@ -20,28 +20,60 @@ function radios(group, onPick) {
     e.preventDefault();
     pick(items[(items.indexOf(document.activeElement) + step + items.length) % items.length], true);
   });
-  pick(items.find((x) => x.getAttribute('aria-checked') === 'true'));
+  const current = () => items.find((x) => x.tabIndex === 0);
+  pick(current());
+  // on 為 false 時不標示選了哪個，但記得位置
+  return { pick, current, mark: (on) => current().setAttribute('aria-checked', String(on)) };
 }
 
-function showPicked() {
+/* 款式：picked 是從色板選的，其他是 stylePlans 的 id */
+function plan() { return stylePlans.find((p) => p.id === state.plan); }
+
+function setPlan(id) {
+  state.plan = id;
   if (!state.color || !state.style) return;
-  $('picked-name').textContent = state.color.name + state.style;
+  const other = plan();
+  styleRadios.mark(!other);
+  colorRadios?.mark(!other);
+  $('picked-name').textContent = other ? other.name : state.color.name + state.style;
+  $('ticket-tip').innerHTML = $('hero-tip').innerHTML = other ? $('blank-tip').innerHTML : styleRadios.current().querySelector('.art').innerHTML;
+  $('hero-book').textContent = other ? '去預約' : '用這組去預約';
+  $('plans').querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.plan === id)));
+  document.querySelector(`input[name=plan][value=${id}]`).checked = true;
   renderTicket();
 }
 
-radios($('fan'), (el) => {
+// 款式分兩組，同時只攤開一組。選中的甲片一定在攤開的那組，插圖的漸層才參照得到。
+const sets = [...$('fan').querySelectorAll('.sticks')];
+const setButtons = [...$('style-sets').children];
+let colorRadios;
+const styleRadios = radios($('fan'), (el) => {
+  sets.forEach((set, n) => {
+    const on = set.contains(el);
+    set.hidden = !on;
+    setButtons[n].setAttribute('aria-pressed', String(on));
+  });
   state.style = el.dataset.style;
-  $('ticket-tip').innerHTML = $('hero-tip').innerHTML = el.querySelector('.art').innerHTML;
-  showPicked();
+  setPlan('picked');
 });
-radios($('dots'), (el) => {
+setButtons.forEach((b, n) => b.addEventListener('click', () => {
+  // 換組時選同一個位置的甲片，換回來就是原本那片
+  const from = sets.find((set) => !set.hidden);
+  if (from !== sets[n]) styleRadios.pick(sets[n].children[[...from.children].indexOf(styleRadios.current())]);
+}));
+colorRadios = radios($('dots'), (el) => {
   const c = state.color = JSON.parse(el.dataset.color);
   const root = document.documentElement.style;
   root.setProperty('--polish', c.polish);
   root.setProperty('--polish-dark', c.dark);
   root.setProperty('--polish-light', c.light);
-  showPicked();
+  setPlan('picked');
 });
+$('plans').addEventListener('click', (e) => {
+  const id = e.target.closest('button')?.dataset.plan;
+  if (id) setPlan(id === state.plan ? 'picked' : id);
+});
+document.querySelectorAll('input[name=plan]').forEach((i) => i.addEventListener('change', () => setPlan(i.value)));
 
 /* 營業狀態 */
 const status = openStatus(hours);
@@ -54,11 +86,11 @@ function service() { return document.querySelector('input[name=service]:checked'
 function wantsStyle() { return 'pickStyle' in service().dataset; }
 
 function message() {
-  const style = wantsStyle() && $('include-style').checked;
+  const style = wantsStyle();
   return lineMessage({
     service: service().value, date: state.date, time: state.time,
     removal: $('needs-removal').checked ? service().dataset.removal : null,
-    color: state.color?.name, style: style ? state.style : null,
+    color: state.color?.name, style: style ? state.style : null, styleNote: style ? plan()?.note : null,
   });
 }
 
@@ -67,7 +99,10 @@ function renderTicket() {
   $('with-removal').hidden = !removal;
   $('removal-name').textContent = removal ?? '';
   $('with-style').hidden = !wantsStyle();
-  $('ticket-tip').hidden = !(wantsStyle() && $('include-style').checked);
+  $('ticket-tip').hidden = !wantsStyle();
+  const tip = wantsStyle() && plan()?.tip;
+  $('plan-tip').hidden = !tip;
+  $('plan-tip').textContent = tip || '';
   $('message').textContent = message();
 }
 
@@ -152,7 +187,6 @@ async function refresh() {
 }
 
 document.querySelectorAll('input[name=service]').forEach((i) => i.addEventListener('change', renderTicket));
-$('include-style').addEventListener('change', renderTicket);
 $('needs-removal').addEventListener('change', renderTicket);
 
 $('send').addEventListener('click', async () => {

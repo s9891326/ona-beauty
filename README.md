@@ -11,7 +11,7 @@
 
 | 想改的東西 | 檔案 |
 |---|---|
-| 電話、地址、LINE、營業時間、服務、價目、體驗價、優惠、顏色、款式、評價 | `src/data/shop.js` |
+| 電話、地址、LINE、營業時間、服務、老師經歷、價目、體驗價、優惠、顏色、款式、評價 | `src/data/shop.js` |
 | 接上即時預約狀況 | `booking/README.md` |
 | 版面與文字段落 | `src/pages/index.astro` |
 | 外觀 | `src/styles/global.css` |

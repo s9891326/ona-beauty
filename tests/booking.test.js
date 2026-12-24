@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import vm from 'node:vm';
-import { hours, booking, services, styles, prices } from '../src/data/shop.js';
+import { hours, booking, services, styleSets, colors, prices } from '../src/data/shop.js';
 import { buildDays, openStatus, lineMessage, slotsFor } from '../src/scripts/schedule.js';
 
 const at = (s) => new Date(`${s}+08:00`);
@@ -72,8 +72,24 @@ test('LINE 訊息內容', () => {
   );
 });
 
+test('不從色板選款式時，LINE 訊息寫明怎麼決定', () => {
+  assert.equal(lineMessage({ service: '凝膠美甲', color: '酒紅', style: '貓眼', styleNote: '當天討論' }), '你好，我想預約：\n服務：凝膠美甲\n款式：當天討論');
+});
+
 test('需要卸甲會寫進 LINE 訊息', () => {
   assert.equal(lineMessage({ service: '凝膠美甲', removal: '卸甲' }), '你好，我想預約：\n服務：凝膠美甲（需要先卸甲）');
+});
+
+test('收合時顯示的代表價格和價目表一致', () => {
+  for (const p of prices) {
+    const all = p.tables.flatMap((t) => t.rows.map((r) => r[2]));
+    for (const m of p.brief.match(/\$[\d,]+/g)) assert.ok(all.includes(m), `${p.name} ${m}`);
+  }
+});
+
+test('色板每組款式數量一樣，名稱不重複', () => {
+  assert.equal(new Set(styleSets.map((s) => s.items.length)).size, 1);
+  for (const list of [styleSets.flatMap((s) => s.items), colors]) assert.equal(new Set(list.map((x) => x.name)).size, list.length);
 });
 
 test('價目表每一列都有價格，有回補欄的每列都有回補價', () => {
@@ -85,5 +101,5 @@ test('價目表每一列都有價格，有回補欄的每列都有回補價', ()
 
 test('每個服務和款式都有圖', () => {
   for (const s of services.flatMap((g) => g.items)) assert.ok(existsSync(new URL(`../src/art/services/${s.id}.svg`, import.meta.url)), s.id);
-  for (const s of styles) assert.ok(existsSync(new URL(`../src/art/tips/${s.id}.svg`, import.meta.url)), s.id);
+  for (const s of styleSets.flatMap((set) => set.items)) assert.ok(existsSync(new URL(`../src/art/tips/${s.id}.svg`, import.meta.url)), s.id);
 });

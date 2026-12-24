@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 220">
+<defs><clipPath id="chrome-clip"><path d="M14 210 V92 C14 38 36 8 60 8 C84 8 106 38 106 92 V210 Q60 222 14 210 Z"/></clipPath><linearGradient id="chrome-metal" x1="14" y1="0" x2="106" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:var(--polish-dark, #8C6376)"/><stop offset=".12" style="stop-color:var(--polish, #B48A9C)"/><stop offset=".25" style="stop-color:var(--polish-light, #DCC3CD)"/><stop offset=".34" style="stop-color:var(--polish, #B48A9C)"/><stop offset=".44" style="stop-color:var(--polish-dark, #8C6376)"/><stop offset=".45" style="stop-color:var(--polish-light, #DCC3CD)"/><stop offset=".6" style="stop-color:var(--polish, #B48A9C)"/><stop offset=".72" style="stop-color:var(--polish-dark, #8C6376)"/><stop offset=".86" style="stop-color:var(--polish, #B48A9C)"/><stop offset=".94" style="stop-color:var(--polish-light, #DCC3CD)"/><stop offset="1" style="stop-color:var(--polish, #B48A9C)"/></linearGradient></defs>
+<g clip-path="url(#chrome-clip)">
+<rect width="120" height="220" fill="url(#chrome-metal)"/>
+<path d="M46 0C36 50 56 92 44 134C34 170 46 196 40 222H50C58 192 46 170 56 136C70 92 48 50 60 0Z" fill="#FFFFFF" opacity=".92"/>
+<path d="M62 0C52 50 74 94 60 138C50 170 62 196 54 222H66C74 196 64 170 74 140C90 94 66 50 76 0Z" style="fill:var(--polish-dark, #8C6376)"/>
+<path d="M65 0C56 50 78 94 64 138C54 170 66 196 58 222H61C69 196 58 170 68 139C83 94 60 50 69 0Z" fill="#5A4238" opacity=".3"/>
+<path d="M88 0C82 56 98 104 86 160C82 184 88 204 84 222H90C95 200 90 184 94 164C106 106 90 54 96 0Z" fill="#FFFFFF" opacity=".75"/>
+<path d="M82 44Q84 57 97 59Q84 61 82 74Q80 61 67 59Q80 57 82 44Z" fill="#FFFFFF"/>
+<path d="M106 92V222H95V96C95 60 84 30 66 8C91 14 106 46 106 92Z" fill="#5A4238" opacity=".17"/>
+<path d="M29 182V96C29 68 36 47 47 35" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+<path d="M29 197v1" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+</g>
+</svg>

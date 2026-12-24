@@ -52,7 +52,7 @@ export const services = [
     items: [
       { id: 'lash3d', name: '3D 日式', text: '根根分明，自然乾淨。' },
       { id: 'lash6d', name: '6D 韓式', text: '細緻羽毛款，輕柔蓬鬆。' },
-      { id: 'lash9d', name: '9D 中式', text: '三款裡最濃密的一款。' },
+      { id: 'lash9d', name: '9D 中式', text: '層次豐富，束感又蓬鬆。' },
     ],
   },
   {
@@ -65,11 +65,28 @@ export const services = [
   },
 ];
 
+// 老師經歷，年份新的在前面
+export const teacher = {
+  name: 'Sharon 老師',
+  intro: '美甲、美睫都通過 TNL、NCCA 中級檢定。',
+  career: [
+    { year: '2021', items: ['歐娜指藝工作室負責人', '在美國學習獨特水晶技術'] },
+    { year: '2019', items: ['鳳凰盃美甲沙龍彩繪組冠軍', '鳳凰盃美睫韓式 6D 靜態組冠軍', '稻江中山社區大學美甲講師', '台北亞樣美甲店長'] },
+    { year: '2017', items: ['取得 TNA、TNL、NCCA 證照'] },
+  ],
+  care: [
+    { name: '美睫', text: '依眼型調整，使用 SGS 合格認證產品和日本黑膠。' },
+    { name: '紋繡', text: '工具完整消毒，一人一套。' },
+  ],
+};
+
 // 價目表，來源是店內紙本價目表。改價格改這裡就好。
 // rows：[項目, 補充, 價格] 或 [項目, 補充, 價格, 回補價]
+// brief 是收合時顯示的代表價格，金額要和 rows 裡的一樣（npm test 會檢查）
 export const prices = [
   {
     name: '美甲',
+    brief: '單色凝膠 $1,200',
     tables: [
       { title: '凝膠', rows: [
         ['單色凝膠', '含基礎保養', '$1,200'],
@@ -102,6 +119,7 @@ export const prices = [
   },
   {
     name: '美睫',
+    brief: '3D $1,500 起，6D $1,700 起',
     tables: [
       { title: '3D 日式', refill: '3 週內回補', rows: [
         ['100 根', '', '$1,500', '$1,000'],
@@ -126,10 +144,11 @@ export const prices = [
         ['專業修眉', '', '$200'],
       ] },
     ],
-    ask: '9D 中式',
+    note: '9D 中式不加價。',
   },
   {
     name: '紋繡',
+    brief: '$5,000 起',
     tables: [
       { title: '半永久紋繡', note: '可維持 1 至 2 年。', rows: [
         ['美瞳線', '', '$5,000'],
@@ -142,7 +161,7 @@ export const prices = [
 
 // 體驗價。was 是價目表上同一項的原價，價目表沒有完全相同的項目就不寫。
 export const trial = {
-  newcomer: '新客體驗 8 折',
+  newcomer: '新客體驗 88 折',
   note: '體驗價已經是折扣後的價格，不再另外打折。',
   items: [
     { name: '手部美甲加保養', price: '$1,000' },
@@ -169,28 +188,60 @@ export const compare = [
   ['味道', '一般', '施作時比較刺鼻'],
 ];
 
-// 甲片款式，id 對應 src/art/tips/<id>.svg
-export const styles = [
-  { id: 'solid', name: '單色' },
-  { id: 'french', name: '法式' },
-  { id: 'gradient', name: '漸層' },
-  { id: 'cateye', name: '貓眼' },
-  { id: 'marble', name: '暈染' },
-  { id: 'check', name: '格紋' },
-  { id: 'flower', name: '小花' },
-  { id: 'foil', name: '金箔' },
+// 甲片款式，分兩組顯示，每組 8 片。id 對應 src/art/tips/<id>.svg
+export const styleSets = [
+  {
+    name: '質感款',
+    items: [
+      { id: 'solid', name: '單色' },
+      { id: 'french', name: '法式' },
+      { id: 'slant', name: '斜法式' },
+      { id: 'cateye', name: '貓眼' },
+      { id: 'gradient', name: '漸層' },
+      { id: 'blush', name: '腮紅' },
+      { id: 'chrome', name: '鏡面' },
+      { id: 'marble', name: '暈染' },
+    ],
+  },
+  {
+    name: '圖案款',
+    items: [
+      { id: 'check', name: '格紋' },
+      { id: 'dots', name: '波點' },
+      { id: 'leopard', name: '豹紋' },
+      { id: 'flower', name: '小花' },
+      { id: 'heart', name: '愛心' },
+      { id: 'bow', name: '蝴蝶結' },
+      { id: 'foil', name: '金箔' },
+      { id: 'gem', name: '貼鑽' },
+    ],
+  },
 ];
 
-// polish 主色、dark 暗面、light 亮面
+// 不從色板選的客人可以選這些。note 會寫進 LINE 訊息的「款式」，tip 是選了之後的提醒
+export const stylePlans = [
+  { id: 'discuss', name: '當天討論款式', short: '當天討論', note: '當天討論' },
+  { id: 'photo', name: '我有參考圖', short: '有參考圖', note: '有參考圖，等一下傳圖片', tip: '傳送預約後，再把參考圖傳到同一個聊天室。' },
+];
+
+// polish 主色、dark 暗面、light 亮面。畫面上一排 8 色
 export const colors = [
   { id: 'lilac', name: '霧藕紫', polish: '#B48A9C', dark: '#8C6376', light: '#DCC3CD' },
+  { id: 'lavender', name: '薰衣草', polish: '#B3A2D2', dark: '#8673AC', light: '#DCD3EC' },
+  { id: 'sakura', name: '櫻花粉', polish: '#F0B3BE', dark: '#CC808E', light: '#FADDE2' },
   { id: 'rose', name: '豆沙', polish: '#CF8F92', dark: '#A8666B', light: '#EBC8C8' },
-  { id: 'wine', name: '酒紅', polish: '#7A1F3A', dark: '#541226', light: '#C46A85' },
+  { id: 'nude', name: '裸膚', polish: '#DDB49C', dark: '#B5866C', light: '#F2DCCD' },
   { id: 'milktea', name: '奶茶', polish: '#CDAE93', dark: '#A1805F', light: '#E9D7C6' },
-  { id: 'forest', name: '墨綠', polish: '#1F4F45', dark: '#12342D', light: '#7FB3A4' },
+  { id: 'milk', name: '奶白', polish: '#F1E6D8', dark: '#CDB9A2', light: '#FFFBF4' },
   { id: 'mist', name: '霧藍', polish: '#8DB0CC', dark: '#5F86A5', light: '#C8DCEA' },
   { id: 'coral', name: '珊瑚', polish: '#EE7D68', dark: '#C2543F', light: '#F9BFB2' },
+  { id: 'red', name: '正紅', polish: '#C4242F', dark: '#8E141E', light: '#EE8A8C' },
+  { id: 'wine', name: '酒紅', polish: '#7A1F3A', dark: '#541226', light: '#C46A85' },
+  { id: 'caramel', name: '焦糖', polish: '#A9673B', dark: '#7A4522', light: '#DDAA82' },
+  { id: 'sage', name: '鼠尾草', polish: '#9DB19B', dark: '#718870', light: '#D0DCCE' },
+  { id: 'forest', name: '墨綠', polish: '#1F4F45', dark: '#12342D', light: '#7FB3A4' },
   { id: 'night', name: '夜空', polish: '#2C2A5A', dark: '#1A183C', light: '#8683C4' },
+  { id: 'black', name: '霧黑', polish: '#2F2A2C', dark: '#171415', light: '#8B8286' },
 ];
 
 // 來源：Google 商家評論。rating、count、topics 是 asOf 當天的數字，記得偶爾更新。

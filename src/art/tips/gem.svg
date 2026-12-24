@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 220">
+<defs><clipPath id="gem-clip"><path d="M14 210 V92 C14 38 36 8 60 8 C84 8 106 38 106 92 V210 Q60 222 14 210 Z"/></clipPath><g id="gem-stone"><circle r="46" fill="#CDAA6D"/><path d="M37 15L15 37L-15 37L-37 15L-37 -15L-15 -37L15 -37L37 -15Z" fill="#E8F1F5"/><path d="M37 15L15 37L8 19L19 8ZM15 37L-15 37L-8 19L8 19ZM-15 37L-37 15L-19 8L-8 19Z" fill="#BFDDE8"/><path d="M-37 -15L-15 -37L-8 -19L-19 -8ZM-15 -37L15 -37L8 -19L-8 -19ZM37 -15L37 15L19 8L19 -8Z" fill="#FFFFFF"/><path d="M19 8L8 19L-8 19L-19 8L-19 -8L-8 -19L8 -19L19 -8Z" fill="#E8F1F5"/><path d="M-19 -8L-8 -19L8 -19Z" fill="#FFFFFF"/></g><path id="gem-drop" d="M0-22C6-12 13-5 13 3A13 13 0 0 1-13 3C-13-5-6-12 0-22Z"/></defs>
+<g clip-path="url(#gem-clip)">
+<rect width="120" height="220" style="fill:var(--polish, #B48A9C)"/>
+<g style="fill:var(--polish-dark, #8C6376)"><circle cx="53.5" cy="178.5" r="23.5"/><circle cx="87.5" cy="186.5" r="12.5"/><circle cx="31.5" cy="149.5" r="11.5"/><circle cx="56.5" cy="132.5" r="10.5"/><circle cx="28.5" cy="199.5" r="9.5"/><circle cx="86.5" cy="110.5" r="7.5"/><circle cx="64.5" cy="100.5" r="9.5"/><circle cx="45.5" cy="74.5" r="7"/><circle cx="74.5" cy="58.5" r="6"/><use href="#gem-drop" transform="translate(81 144) rotate(28) scale(1.12)"/></g>
+<use href="#gem-stone" transform="translate(52 176) scale(0.511)"/>
+<use href="#gem-stone" transform="translate(86 184) scale(0.272)"/>
+<use href="#gem-stone" transform="translate(30 147) scale(0.25)"/>
+<use href="#gem-stone" transform="translate(55 130) scale(0.228)"/>
+<use href="#gem-stone" transform="translate(27 197) scale(0.207)"/>
+<use href="#gem-stone" transform="translate(85 108) scale(0.163)"/>
+<use href="#gem-stone" transform="translate(63 98) scale(0.207)"/>
+<use href="#gem-stone" transform="translate(44 72) scale(0.152)"/>
+<use href="#gem-stone" transform="translate(73 56) scale(0.13)"/>
+<g transform="translate(79 140) rotate(28)"><use href="#gem-drop" fill="#E8F1F5" stroke="#CDAA6D" stroke-width="3" stroke-linejoin="round"/><path d="M0-19L0-5L9 4L11 0C9-6 4-12 0-19ZM9 4L0 13C6 14 11 10 11 3Z" fill="#BFDDE8"/><path d="M0-19L0-5L-9 4L-11 0C-9-6-4-12 0-19ZM-9 4L0 13L0 5Z" fill="#FFFFFF"/></g>
+<g fill="#CDAA6D"><circle cx="72" cy="120" r="3"/><circle cx="37" cy="108" r="3"/><circle cx="58" cy="52" r="2.5"/><circle cx="92" cy="164" r="3"/><circle cx="70" cy="80" r="2.5"/></g>
+<path d="M36 162Q38 171 47 173Q38 175 36 184Q34 175 25 173Q34 171 36 162Z" fill="#FFFFFF"/>
+<path d="M106 92V222H95V96C95 60 84 30 66 8C91 14 106 46 106 92Z" fill="#5A4238" opacity=".17"/>
+<path d="M29 182V96C29 68 36 47 47 35" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+<path d="M29 197v1" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+</g>
+</svg>
