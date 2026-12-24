@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280">
+<ellipse cx="180" cy="259" rx="170" ry="7" fill="#5A4238" opacity=".08"/>
+<!-- second toe, then big toe -->
+<path d="M16 262V152C16 122 34 106 56 106S96 122 96 152V262Z" fill="#E3BFA9"/>
+<path d="M30 146C30 130 42 121 56 121S82 130 82 146V160Q56 172 30 160Z" style="fill:var(--polish-light, #DCC3CD)"/>
+<path d="M39 148V141Q40 133 48 130" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<path d="M62 262C68 228 58 184 60 132C62 68 96 36 144 36S226 68 228 132C230 184 214 232 214 262Z" fill="#F3DCCB"/>
+<path d="M186 46C214 62 228 92 228 132C230 184 214 232 214 262H192C196 220 208 180 207 132C206 96 202 70 186 46Z" fill="#E3BFA9"/>
+<path d="M82 148V98C82 72 102 61 144 61S206 72 206 98V148C192 172 96 172 82 148Z" fill="#E3BFA9"/>
+<path d="M88 145V99C88 78 107 68 144 68S200 78 200 99V145C184 163 104 163 88 145Z" style="fill:var(--polish-light, #DCC3CD)"/>
+<path d="M200 99V145Q190 154 176 156C182 128 184 100 172 72C191 76 200 85 200 99Z" style="fill:var(--polish, #B48A9C)" opacity=".5"/>
+<path d="M118 148C126 134 162 134 170 148C158 160 130 160 118 148Z" fill="#FFFFFF" opacity=".45"/>
+<path d="M104 124V100Q106 86 120 82" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".85"/>
+<path d="M100 196C126 207 164 207 188 196" fill="none" stroke="#E3BFA9" stroke-width="4" stroke-linecap="round"/>
+<!-- folded towel -->
+<rect x="232" y="214" width="120" height="48" rx="14" fill="#8FA58C"/>
+<path d="M246 214H338C346 214 352 220 352 228V234H232V228C232 220 238 214 246 214Z" fill="#A4B7A1"/>
+<path d="M232 238H352" stroke="#F7EFE4" stroke-width="5"/>
+<path d="M246 224H302" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+<!-- cuticle nippers, jaws up -->
+<g transform="translate(290 98) rotate(-8)">
+<path d="M-8 -2C-26 24 -44 58 -34 104C-32 114 -20 112 -21 102C-27 66 -10 36 8 12Z" fill="#BDB3A6"/>
+<path d="M8 -2C26 24 44 58 34 104C32 114 20 112 21 102C27 66 10 36 -8 12Z" fill="#D5CDC2"/>
+<g fill="none" stroke-width="14" stroke-linecap="round" style="stroke:var(--polish, #B48A9C)"><path d="M-29 56C-33 72 -32 90 -28 104"/><path d="M29 56C33 72 32 90 28 104"/></g>
+<path d="M-20 58Q-6 52 -3 40M20 58Q6 52 3 40" fill="none" stroke="#A88548" stroke-width="3" stroke-linecap="round"/>
+<path d="M-1 -48C-13 -40 -18 -18 -11 2L5 4C-2 -12 -4 -30 -1 -48Z" fill="#D5CDC2"/>
+<path d="M1 -48C13 -40 18 -18 11 2L-5 4C2 -12 4 -30 1 -48Z" fill="#BDB3A6"/>
+<path d="M-10 -28Q-12 -18 -9 -8" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+<circle cx="0" cy="6" r="13" fill="#CDAA6D"/><circle cx="-4" cy="2" r="4" fill="#FFFFFF" opacity=".8"/>
+</g>
+</svg>

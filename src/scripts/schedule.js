@@ -60,10 +60,10 @@ export function openStatus(hours, now = new Date()) {
 
 export const dayLabel = (date) => `${Number(date.slice(5, 7))}/${Number(date.slice(8))}（${WEEKDAYS[weekday(date)]}）`;
 
-export function lineMessage({ service, color, style, date, time }) {
+export function lineMessage({ service, removal, color, style, date, time }) {
   return [
     '你好，我想預約：',
-    service && `服務：${service}`,
+    service && `服務：${service}${removal ? `（需要先${removal}）` : ''}`,
     style && `款式：${color}${style}`,
     date && `時間：${dayLabel(date)}${time ? ` ${time}` : ''}`,
   ].filter(Boolean).join('\n');

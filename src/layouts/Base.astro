@@ -15,6 +15,7 @@ const ld = {
   address: { '@type': 'PostalAddress', streetAddress: '中興路一段50號', addressLocality: '新店區', addressRegion: '新北市', postalCode: '231', addressCountry: 'TW' },
   geo: { '@type': 'GeoCoordinates', latitude: shop.geo.lat, longitude: shop.geo.lng },
   hasMap: shop.mapUrl,
+  sameAs: [shop.igUrl, shop.fbUrl],
   openingHoursSpecification: Object.entries(hours).filter(([, h]) => h).map(([d, h]) => ({
     '@type': 'OpeningHoursSpecification', dayOfWeek: days[d], opens: h[0], closes: h[1],
   })),
@@ -27,6 +28,7 @@ const ld = {
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta name="theme-color" content="#FBF6EE" />
     <link rel="canonical" href={url} />
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
     <meta property="og:type" content="website" />
@@ -38,7 +40,7 @@ const ld = {
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" />
     <script type="application/ld+json" is:inline set:html={JSON.stringify(ld)} />
   </head>
   <body>

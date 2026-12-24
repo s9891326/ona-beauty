@@ -1,51 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520">
-<ellipse cx="480" cy="490" rx="468" ry="24" style="fill:var(--polish-light, #DDD0EA)" opacity=".34"/>
+<ellipse cx="480" cy="490" rx="468" ry="24" style="fill:var(--polish-light, #DCC3CD)" opacity=".34"/>
 
 <!-- floor lamp -->
 <g>
-<path d="M62 196L18 330H166L122 196Z" fill="#D9B45B" opacity=".12"/>
-<ellipse cx="92" cy="486" rx="38" ry="8" fill="#B08A35"/><ellipse cx="92" cy="482" rx="38" ry="8" fill="#D9B45B"/>
-<rect x="88" y="190" width="8" height="292" fill="#D9B45B"/><rect x="93" y="190" width="3" height="292" fill="#B08A35"/>
+<path d="M62 196L18 330H166L122 196Z" fill="#CDAA6D" opacity=".12"/>
+<ellipse cx="92" cy="486" rx="38" ry="8" fill="#A88548"/><ellipse cx="92" cy="482" rx="38" ry="8" fill="#CDAA6D"/>
+<rect x="88" y="190" width="8" height="292" fill="#CDAA6D"/><rect x="93" y="190" width="3" height="292" fill="#A88548"/>
 <path d="M62 128H122L142 196Q92 210 42 196Z" fill="#F3DCCB"/>
 <path d="M112 128H122L142 196Q132 199 120 201Z" fill="#D9B49E"/>
 <ellipse cx="92" cy="128" rx="30" ry="6" fill="#FFF3EA"/>
-<path d="M42 196Q92 210 142 196" fill="none" stroke="#B08A35" stroke-width="4" stroke-linecap="round"/>
+<path d="M42 196Q92 210 142 196" fill="none" stroke="#A88548" stroke-width="4" stroke-linecap="round"/>
 <path d="M68 142L56 184" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity=".6"/>
 </g>
 
 <!-- armchair -->
 <g>
-<g fill="#B08A35"><path d="M166 456H190L181 490H173Z"/><path d="M398 456H422L415 490H407Z"/></g>
-<path d="M182 366V232C182 184 216 164 294 164S406 184 406 232V366Z" style="fill:var(--polish-dark, #8A72A8)"/>
-<path d="M194 366V236C194 194 224 176 294 176S394 194 394 236V366Z" style="fill:var(--polish, #B9A3D0)"/>
+<g fill="#A88548"><path d="M166 456H190L181 490H173Z"/><path d="M398 456H422L415 490H407Z"/></g>
+<path d="M182 366V232C182 184 216 164 294 164S406 184 406 232V366Z" style="fill:var(--polish-dark, #8C6376)"/>
+<path d="M194 366V236C194 194 224 176 294 176S394 194 394 236V366Z" style="fill:var(--polish, #B48A9C)"/>
 <path d="M212 268V236C213 210 232 196 266 193" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".45"/>
-<g style="fill:var(--polish-dark, #8A72A8)"><circle cx="262" cy="244" r="4"/><circle cx="326" cy="244" r="4"/><circle cx="294" cy="276" r="4"/></g>
-<rect x="160" y="370" width="268" height="96" rx="20" style="fill:var(--polish-dark, #8A72A8)"/>
+<g style="fill:var(--polish-dark, #8C6376)"><circle cx="262" cy="244" r="4"/><circle cx="326" cy="244" r="4"/><circle cx="294" cy="276" r="4"/></g>
+<rect x="160" y="370" width="268" height="96" rx="20" style="fill:var(--polish-dark, #8C6376)"/>
 <!-- seat cushion: top and front -->
-<path d="M208 346H380L392 382H196Z" style="fill:var(--polish-light, #DDD0EA)"/>
-<rect x="196" y="376" width="196" height="50" rx="14" style="fill:var(--polish, #B9A3D0)"/>
-<path d="M196 408H392V412Q392 426 378 426H210Q196 426 196 412Z" fill="#2B1B33" opacity=".12"/>
+<path d="M208 346H380L392 382H196Z" style="fill:var(--polish-light, #DCC3CD)"/>
+<rect x="196" y="376" width="196" height="50" rx="14" style="fill:var(--polish, #B48A9C)"/>
+<path d="M196 408H392V412Q392 426 378 426H210Q196 426 196 412Z" fill="#5A4238" opacity=".12"/>
 <!-- arms: inner side gives depth, rolled top -->
-<path d="M196 322L222 338V440L196 468Z" style="fill:var(--polish-dark, #8A72A8)"/>
-<path d="M392 322L366 338V440L392 468Z" style="fill:var(--polish-dark, #8A72A8)"/>
-<path d="M146 328H210V454Q210 468 196 468H160Q146 468 146 454Z" style="fill:var(--polish, #B9A3D0)"/>
-<path d="M378 328H442V454Q442 468 428 468H392Q378 468 378 454Z" style="fill:var(--polish, #B9A3D0)"/>
-<rect x="138" y="304" width="80" height="44" rx="22" style="fill:var(--polish, #B9A3D0)"/>
-<rect x="370" y="304" width="80" height="44" rx="22" style="fill:var(--polish, #B9A3D0)"/>
-<path d="M140 320C144 310 150 304 160 304H196C206 304 214 310 216 320C196 332 160 332 140 320Z" style="fill:var(--polish-light, #DDD0EA)"/>
-<path d="M372 320C374 310 382 304 392 304H428C438 304 444 310 448 320C428 332 392 332 372 320Z" style="fill:var(--polish-light, #DDD0EA)"/>
+<path d="M196 322L222 338V440L196 468Z" style="fill:var(--polish-dark, #8C6376)"/>
+<path d="M392 322L366 338V440L392 468Z" style="fill:var(--polish-dark, #8C6376)"/>
+<path d="M146 328H210V454Q210 468 196 468H160Q146 468 146 454Z" style="fill:var(--polish, #B48A9C)"/>
+<path d="M378 328H442V454Q442 468 428 468H392Q378 468 378 454Z" style="fill:var(--polish, #B48A9C)"/>
+<rect x="138" y="304" width="80" height="44" rx="22" style="fill:var(--polish, #B48A9C)"/>
+<rect x="370" y="304" width="80" height="44" rx="22" style="fill:var(--polish, #B48A9C)"/>
+<path d="M140 320C144 310 150 304 160 304H196C206 304 214 310 216 320C196 332 160 332 140 320Z" style="fill:var(--polish-light, #DCC3CD)"/>
+<path d="M372 320C374 310 382 304 392 304H428C438 304 444 310 448 320C428 332 392 332 372 320Z" style="fill:var(--polish-light, #DCC3CD)"/>
 <path d="M160 358V436M392 358V436" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".35"/>
 <!-- pillow resting on the left arm -->
 <g transform="translate(226 340) rotate(-14)">
 <path d="M-38 -34Q0 -24 38 -34Q28 0 38 34Q0 24 -38 34Q-28 0 -38 -34Z" fill="#F3DCCB"/>
 <path d="M38 -34Q28 0 38 34Q0 24 -38 34Q10 14 24 4Q34 -10 38 -34Z" fill="#D9B49E"/>
-<circle r="5" fill="#D9B45B"/>
+<circle r="5" fill="#CDAA6D"/>
 </g>
 </g>
 
 <!-- foot bath in front of the chair -->
 <g transform="translate(312 492) scale(.92) translate(-312 -492)">
-<ellipse cx="312" cy="490" rx="78" ry="8" fill="#2B1B33" opacity=".12"/>
+<ellipse cx="312" cy="490" rx="78" ry="8" fill="#5A4238" opacity=".12"/>
 <g fill="#BFDDE8">
 <path d="M282 398C264 378 298 366 284 346C278 336 283 327 292 321C289 332 297 337 303 345C316 366 284 378 294 398Q288 403 282 398Z"/>
 <path d="M322 392C302 368 346 352 328 324C320 312 326 297 338 290C335 304 344 310 351 320C368 348 324 366 336 392Q329 398 322 392Z"/>
@@ -53,37 +53,37 @@
 <path d="M238 416L250 472C258 496 366 496 374 472L386 416Z" fill="#C9976B"/>
 <path d="M352 426L386 416L374 472C371 482 362 486 352 489Z" fill="#A8774F"/>
 <path d="M262 432L270 484M290 440L294 490M320 442V491M350 438L346 489" stroke="#8C5F3E" stroke-width="2.5" stroke-linecap="round" fill="none"/>
-<path d="M243 439C268 458 356 458 381 439L378 451C354 470 270 470 246 451Z" fill="#B08A35"/>
+<path d="M243 439C268 458 356 458 381 439L378 451C354 470 270 470 246 451Z" fill="#A88548"/>
 <ellipse cx="312" cy="416" rx="74" ry="20" fill="#E2B98F"/>
 <ellipse cx="312" cy="416" rx="64" ry="14" fill="#8C5F3E"/>
 <path d="M250 420C256 411 280 405 312 405S368 411 374 420C366 427 342 430 312 430S258 427 250 420Z" fill="#BFDDE8"/>
 <path d="M264 419Q276 412 294 411" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
-<g style="fill:var(--polish, #B9A3D0)"><path d="M298 421c5-8 17-7 19-1-4 6-15 7-19 1z"/><path d="M338 417c3-6 14-8 18-2-3 6-13 8-18 2z"/></g>
+<g style="fill:var(--polish, #B48A9C)"><path d="M298 421c5-8 17-7 19-1-4 6-15 7-19 1z"/><path d="M338 417c3-6 14-8 18-2-3 6-13 8-18 2z"/></g>
 <path d="M250 434L258 474" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity=".35"/>
 </g>
 
 <!-- side table with tea and polish -->
 <g>
-<ellipse cx="520" cy="485" rx="44" ry="8" fill="#B08A35"/><ellipse cx="520" cy="481" rx="44" ry="8" fill="#D9B45B"/>
-<rect x="515" y="380" width="10" height="100" fill="#D9B45B"/><rect x="521" y="380" width="4" height="100" fill="#B08A35"/>
-<path d="M452 374V382C452 402 588 402 588 382V374Z" fill="#CBBFDA"/>
-<ellipse cx="520" cy="374" rx="68" ry="15" fill="#FFFFFF" stroke="#DDD3E8" stroke-width="3"/>
-<ellipse cx="482" cy="374" rx="24" ry="6" fill="#DDD3E8"/>
+<ellipse cx="520" cy="485" rx="44" ry="8" fill="#A88548"/><ellipse cx="520" cy="481" rx="44" ry="8" fill="#CDAA6D"/>
+<rect x="515" y="380" width="10" height="100" fill="#CDAA6D"/><rect x="521" y="380" width="4" height="100" fill="#A88548"/>
+<path d="M452 374V382C452 402 588 402 588 382V374Z" fill="#E0CFC3"/>
+<ellipse cx="520" cy="374" rx="68" ry="15" fill="#FFFFFF" stroke="#EBDDD2" stroke-width="3"/>
+<ellipse cx="482" cy="374" rx="24" ry="6" fill="#EBDDD2"/>
 <path d="M465 348H499C499 366 492 374 482 374S465 366 465 348Z" fill="#F3DCCB"/>
 <path d="M498 352C512 350 510 367 494 366" fill="none" stroke="#F3DCCB" stroke-width="5" stroke-linecap="round"/>
-<ellipse cx="482" cy="348" rx="17" ry="4.5" fill="#FFF3EA"/><ellipse cx="482" cy="348.5" rx="13" ry="3" fill="#B08A35"/>
+<ellipse cx="482" cy="348" rx="17" ry="4.5" fill="#FFF3EA"/><ellipse cx="482" cy="348.5" rx="13" ry="3" fill="#A88548"/>
 <path d="M478 338C470 328 486 322 480 310" fill="none" stroke="#BFDDE8" stroke-width="4" stroke-linecap="round"/>
 <g>
-<rect x="515" y="350" width="18" height="28" rx="6" style="fill:var(--polish, #B9A3D0)"/><rect x="519" y="334" width="10" height="18" rx="3" fill="#2B1B33"/>
-<rect x="537" y="354" width="18" height="26" rx="6" style="fill:var(--polish-light, #DDD0EA)"/><rect x="541" y="339" width="10" height="17" rx="3" fill="#2B1B33"/>
-<rect x="559" y="349" width="18" height="28" rx="6" style="fill:var(--polish-dark, #8A72A8)"/><rect x="563" y="333" width="10" height="18" rx="3" fill="#2B1B33"/>
+<rect x="515" y="350" width="18" height="28" rx="6" style="fill:var(--polish, #B48A9C)"/><rect x="519" y="334" width="10" height="18" rx="3" fill="#5A4238"/>
+<rect x="537" y="354" width="18" height="26" rx="6" style="fill:var(--polish-light, #DCC3CD)"/><rect x="541" y="339" width="10" height="17" rx="3" fill="#5A4238"/>
+<rect x="559" y="349" width="18" height="28" rx="6" style="fill:var(--polish-dark, #8C6376)"/><rect x="563" y="333" width="10" height="18" rx="3" fill="#5A4238"/>
 <path d="M519 356v15M541 360v13M563 355v15" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".6"/>
 </g>
 </g>
 
 <!-- low cabinet -->
 <g>
-<g fill="#B08A35"><path d="M630 462H646L640 490H634Z"/><path d="M822 462H838L834 490H828Z"/></g>
+<g fill="#A88548"><path d="M630 462H646L640 490H634Z"/><path d="M822 462H838L834 490H828Z"/></g>
 <rect x="612" y="388" width="244" height="80" rx="12" fill="#C9976B"/>
 <rect x="606" y="382" width="256" height="16" rx="7" fill="#E2B98F"/>
 <g fill="#E2B98F"><rect x="624" y="408" width="106" height="48" rx="7"/><rect x="738" y="408" width="106" height="48" rx="7"/></g>
@@ -91,10 +91,10 @@
 </g>
 <!-- television with a landscape -->
 <g>
-<path d="M712 360H756L766 383H702Z" fill="#2B1B33"/>
-<rect x="622" y="222" width="224" height="146" rx="14" fill="#2B1B33"/>
+<path d="M712 360H756L766 383H702Z" fill="#5A4238"/>
+<rect x="622" y="222" width="224" height="146" rx="14" fill="#5A4238"/>
 <rect x="632" y="232" width="204" height="126" rx="6" fill="#BFDDE8"/>
-<circle cx="796" cy="262" r="14" fill="#D9B45B"/>
+<circle cx="796" cy="262" r="14" fill="#CDAA6D"/>
 <path d="M632 322L686 264L724 306L756 280L836 334V340H632Z" fill="#6E9C86"/>
 <path d="M686 264L701 281L692 278L685 286L678 278L672 279Z" fill="#FFFFFF"/>
 <path d="M632 320Q690 306 740 326T836 322V352Q836 358 830 358H638Q632 358 632 352Z" fill="#557D6B"/>

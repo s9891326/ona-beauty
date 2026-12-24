@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280">
+<ellipse cx="180" cy="259" rx="160" ry="7" fill="#5A4238" opacity=".08"/>
+<!-- fingertip pad -->
+<path d="M34 262V128C34 62 72 22 130 22S226 62 226 128V262Z" fill="#F3DCCB"/>
+<path d="M172 34C206 50 226 84 226 128V262H202C208 200 214 90 172 34Z" fill="#E3BFA9"/>
+<!-- nail plate -->
+<path d="M62 208V112C62 66 90 40 130 40S198 66 198 112V208C180 232 80 232 62 208Z" fill="#E3BFA9"/>
+<path d="M68 204V112C68 70 94 47 130 47S192 70 192 112V204C174 224 86 224 68 204Z" style="fill:var(--polish-light, #DCC3CD)"/>
+<path d="M192 112V204Q182 215 164 218C172 180 174 110 160 55C180 66 192 86 192 112Z" style="fill:var(--polish, #B48A9C)" opacity=".55"/>
+<path d="M92 200C100 182 160 182 168 200C150 224 110 224 92 200Z" fill="#FFFFFF" opacity=".45"/>
+<path d="M84 154V108C84 90 92 76 104 68" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity=".85"/>
+<path d="M84 174v3" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity=".85"/>
+<!-- gold correction wire hooked on both sides -->
+<path d="M64 132Q130 112 196 132" fill="none" stroke="#A88548" stroke-width="10" stroke-linecap="round"/>
+<path d="M64 129Q130 109 196 129" fill="none" stroke="#CDAA6D" stroke-width="7" stroke-linecap="round"/>
+<path d="M76 125Q96 120 112 119" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+<g fill="none" stroke="#A88548" stroke-width="6" stroke-linecap="round"><path d="M70 130C56 126 52 142 66 145"/><path d="M190 130C204 126 208 142 194 145"/></g>
+<rect x="116" y="110" width="28" height="22" rx="7" fill="#CDAA6D"/><path d="M122 116H136" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/><circle cx="130" cy="125" r="3.5" fill="#A88548"/>
+<!-- metal nail file -->
+<g transform="translate(292 140) rotate(12)">
+<path d="M-17 24V-98C-17 -110 -10 -118 0 -118S17 -110 17 -98V24Z" fill="#D5CDC2"/>
+<path d="M0 -118C10 -118 17 -110 17 -98V24H0Z" fill="#BDB3A6"/>
+<g stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".8" fill="none"><path d="M-10 -96L10 -76M-10 -76L10 -56M-10 -56L10 -36M-10 -36L10 -16M-10 -16L10 4M10 -96L-10 -76M10 -76L-10 -56M10 -56L-10 -36M10 -36L-10 -16M10 -16L-10 4"/></g>
+<rect x="-20" y="18" width="40" height="12" rx="3" fill="#CDAA6D"/>
+<rect x="-20" y="30" width="40" height="86" rx="18" style="fill:var(--polish, #B48A9C)"/>
+<path d="M4 30H20V98C20 108 14 116 4 116Z" style="fill:var(--polish-dark, #8C6376)"/>
+<rect x="-12" y="40" width="7" height="60" rx="3.5" fill="#FFFFFF" opacity=".5"/>
+</g>
+</svg>

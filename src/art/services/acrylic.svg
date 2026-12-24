@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280">
+<ellipse cx="180" cy="258" rx="166" ry="7" fill="#5A4238" opacity=".08"/>
+<!-- sculpted nail tip: coffin extension over a natural base -->
+<path d="M262 244V172C262 122 274 70 284 36Q286 30 292 30H320Q326 30 328 36C338 70 350 122 350 172V244C340 266 272 266 262 244Z" style="fill:var(--polish, #B48A9C)"/>
+<path d="M262 244V190C284 164 328 164 350 190V244C340 266 272 266 262 244Z" style="fill:var(--polish-light, #DCC3CD)"/>
+<path d="M322 30Q326 31 328 36C338 70 350 122 350 172V244C347 251 339 256 330 258C338 180 334 100 312 30Z" fill="#5A4238" opacity=".18"/>
+<path d="M276 160C276 120 284 84 294 48" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".65"/>
+<path d="M276 204V232" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".75"/>
+<!-- open powder jar -->
+<path d="M18 186V240C18 254 30 262 44 262H112C126 262 138 254 138 240V186Z" fill="#F3DCCB"/>
+<path d="M108 186H138V240C138 254 126 262 112 262H106C114 254 116 248 116 238Z" fill="#E3BFA9"/>
+<ellipse cx="78" cy="186" rx="60" ry="19" fill="#FFFFFF"/>
+<ellipse cx="78" cy="187" rx="50" ry="13" fill="#E3BFA9"/>
+<path d="M30 189C40 176 56 170 78 171C102 171 118 178 126 189C114 202 42 202 30 189Z" fill="#E7C4B8"/>
+<path d="M46 185C54 178 64 176 76 176" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+<rect x="18" y="212" width="120" height="24" fill="#CDAA6D"/><rect x="108" y="212" width="30" height="24" fill="#A88548"/>
+<rect x="28" y="194" width="8" height="54" rx="4" fill="#FFFFFF" opacity=".55"/>
+<!-- glass dappen dish -->
+<path d="M148 214C148 232 160 236 164 244L160 262H236L232 244C236 236 248 232 248 214Z" fill="#E9E4DC"/>
+<path d="M226 214H248C248 232 236 236 232 244L236 262H218C222 250 228 232 226 214Z" fill="#D5CDC2"/>
+<ellipse cx="198" cy="214" rx="50" ry="14" fill="#FFFFFF"/>
+<ellipse cx="198" cy="215" rx="42" ry="10" fill="#D5CDC2"/>
+<ellipse cx="198" cy="217" rx="38" ry="7" fill="#DDE5DA"/>
+<path d="M172 217Q184 213 202 213" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+<path d="M160 225C162 233 168 236 171 243" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+<!-- acrylic brush with powder bead -->
+<g transform="translate(206 164) rotate(33)">
+<path d="M2 0C-10 -10 -34 -11 -44 -8V8C-34 11 -10 10 2 0Z" fill="#A88548"/>
+<path d="M-4 -2C-14 -7 -30 -8 -42 -5V0C-30 -3 -16 -3 -4 -2Z" fill="#CDAA6D"/>
+<rect x="-78" y="-9" width="36" height="18" rx="3" fill="#CDAA6D"/><rect x="-78" y="2" width="36" height="7" fill="#A88548"/>
+<path d="M-78 -9H-184C-198 -7 -198 7 -184 9H-78Z" fill="#5A4238"/>
+<path d="M-176 -4H-86" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".4"/>
+<ellipse cx="2" cy="1" rx="15" ry="13" style="fill:var(--polish, #B48A9C)"/>
+<ellipse cx="-2" cy="-4" rx="6" ry="4" fill="#FFFFFF" opacity=".75"/>
+</g>
+</svg>

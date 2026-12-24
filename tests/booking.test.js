@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import vm from 'node:vm';
-import { hours, booking, services, styles } from '../src/data/shop.js';
+import { hours, booking, services, styles, prices } from '../src/data/shop.js';
 import { buildDays, openStatus, lineMessage, slotsFor } from '../src/scripts/schedule.js';
 
 const at = (s) => new Date(`${s}+08:00`);
@@ -67,12 +67,23 @@ test('營業狀態用台北時間', () => {
 
 test('LINE 訊息內容', () => {
   assert.equal(
-    lineMessage({ service: '光療美甲', color: '酒紅', style: '貓眼', date: '2026-12-24', time: '10:00' }),
-    '你好，我想預約：\n服務：光療美甲\n款式：酒紅貓眼\n時間：12/24（四） 10:00',
+    lineMessage({ service: '凝膠美甲', color: '酒紅', style: '貓眼', date: '2026-12-24', time: '10:00' }),
+    '你好，我想預約：\n服務：凝膠美甲\n款式：酒紅貓眼\n時間：12/24（四） 10:00',
   );
 });
 
+test('需要卸甲會寫進 LINE 訊息', () => {
+  assert.equal(lineMessage({ service: '凝膠美甲', removal: '卸甲' }), '你好，我想預約：\n服務：凝膠美甲（需要先卸甲）');
+});
+
+test('價目表每一列都有價格，有回補欄的每列都有回補價', () => {
+  for (const t of prices.flatMap((p) => p.tables)) for (const r of t.rows) {
+    assert.equal(r.length, t.refill ? 4 : 3, `${t.title} ${r[0]}`);
+    assert.match(r.at(-1), /\$\d|免費/, `${t.title} ${r[0]}`);
+  }
+});
+
 test('每個服務和款式都有圖', () => {
-  for (const s of services) assert.ok(existsSync(new URL(`../src/art/services/${s.id}.svg`, import.meta.url)), s.id);
+  for (const s of services.flatMap((g) => g.items)) assert.ok(existsSync(new URL(`../src/art/services/${s.id}.svg`, import.meta.url)), s.id);
   for (const s of styles) assert.ok(existsSync(new URL(`../src/art/tips/${s.id}.svg`, import.meta.url)), s.id);
 });

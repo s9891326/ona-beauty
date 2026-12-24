@@ -1,8 +1,7 @@
 import { defineConfig } from 'astro/config';
 
-// 之後換成自己的網域時：site 改成新網址，base 改成 '/'
+// 之後換成自己的網域時，改 site 就好
 export default defineConfig({
-  site: 'https://s9891326.github.io',
-  base: '/ona-beauty',
+  site: 'https://ona-beauty.pages.dev',
   devToolbar: { enabled: false },
 });

@@ -8,27 +8,27 @@
 <path d="M160 100C160 88 154 80 142 74C118 62 82 56 58 68C42 76 30 88 18 104C38 94 52 86 68 84C92 82 118 90 146 108C154 112 161 110 160 100Z" fill="url(#brow-mist)"/>
 <g fill="none" stroke="#4A302A" stroke-width="1.8" stroke-linecap="round" opacity=".75"><path d="M160 104q-2-12 2-22M152 104q-5-14-2-27M142 98q-4-14 3-26M130 92q0-13 11-23M116 88q2-12 16-22M101 85q4-11 20-20M86 83q6-10 22-18M71 84q8-10 23-19M56 88q8-10 22-19M42 93q8-8 18-14"/></g>
 </g>
-<ellipse cx="180" cy="259" rx="164" ry="7" fill="#2B1B33" opacity=".08"/>
+<ellipse cx="180" cy="259" rx="164" ry="7" fill="#5A4238" opacity=".08"/>
 <!-- round hand mirror on stand -->
-<path d="M262 260C262 248 278 244 292 244S322 248 322 260Z" fill="#B08A35"/>
-<rect x="287" y="216" width="10" height="32" fill="#D9B45B"/>
-<circle cx="292" cy="176" r="50" style="fill:var(--polish, #B9A3D0)"/>
+<path d="M262 260C262 248 278 244 292 244S322 248 322 260Z" fill="#A88548"/>
+<rect x="287" y="216" width="10" height="32" fill="#CDAA6D"/>
+<circle cx="292" cy="176" r="50" style="fill:var(--polish, #B48A9C)"/>
 <circle cx="292" cy="176" r="39" fill="#BFDDE8"/>
 <path d="M265 172C267 157 276 148 289 145M270 192l4 6" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
 <!-- brow pencil -->
 <g transform="translate(16 204) rotate(3)">
 <path d="M0 0L26 -10V10Z" fill="#F3DCCB"/><path d="M0 0L10 -3.8V3.8Z" fill="#4A302A"/>
-<rect x="26" y="-10" width="150" height="20" style="fill:var(--polish-dark, #8A72A8)"/><rect x="26" y="-10" width="150" height="9" style="fill:var(--polish, #B9A3D0)"/>
-<rect x="176" y="-10" width="14" height="20" fill="#D9B45B"/><rect x="190" y="-10" width="30" height="20" rx="8" fill="#2B1B33"/>
+<rect x="26" y="-10" width="150" height="20" style="fill:var(--polish-dark, #8C6376)"/><rect x="26" y="-10" width="150" height="9" style="fill:var(--polish, #B48A9C)"/>
+<rect x="176" y="-10" width="14" height="20" fill="#CDAA6D"/><rect x="190" y="-10" width="30" height="20" rx="8" fill="#5A4238"/>
 <path d="M34 -5H166" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".55"/>
 </g>
 <!-- microblading / powder brow pen -->
 <g transform="translate(34 244)">
-<path d="M0 0H20" stroke="#8D879C" stroke-width="3" stroke-linecap="round"/>
-<path d="M18 -5L44 -11V11L18 5Z" fill="#D9B45B"/>
-<rect x="44" y="-13" width="52" height="26" rx="4" fill="#B08A35"/>
-<path d="M54 -13V13M64 -13V13M74 -13V13M84 -13V13" stroke="#D9B45B" stroke-width="4"/>
-<rect x="96" y="-15" width="116" height="30" rx="13" fill="#2B1B33"/>
+<path d="M0 0H20" stroke="#9A897E" stroke-width="3" stroke-linecap="round"/>
+<path d="M18 -5L44 -11V11L18 5Z" fill="#CDAA6D"/>
+<rect x="44" y="-13" width="52" height="26" rx="4" fill="#A88548"/>
+<path d="M54 -13V13M64 -13V13M74 -13V13M84 -13V13" stroke="#CDAA6D" stroke-width="4"/>
+<rect x="96" y="-15" width="116" height="30" rx="13" fill="#5A4238"/>
 <path d="M106 -7H196" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity=".35"/>
 </g>
 </svg>

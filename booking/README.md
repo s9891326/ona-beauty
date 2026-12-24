@@ -22,6 +22,10 @@
 
 改營業時間時，`src/data/shop.js` 和 `Code.gs` 的 `HOURS` 兩邊都要改，`npm test` 會檢查有沒有一致。
 
+## 平常用 TimeTree 的話
+
+TimeTree 沒有開放給網站讀取，也不能把行程匯出到 Google 日曆，所以**預約要記在 Google 日曆**。手機加好同一個 Google 帳號後，在 TimeTree 打開外部日曆，就能在 TimeTree 裡看到這些預約。
+
 ## 先看效果
 
 在網址後面加 `?demo=1` 會用示範資料顯示接上之後的樣子。

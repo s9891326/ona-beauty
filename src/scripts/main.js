@@ -31,7 +31,7 @@ function showPicked() {
 
 radios($('fan'), (el) => {
   state.style = el.dataset.style;
-  $('ticket-tip').innerHTML = el.querySelector('.art').innerHTML;
+  $('ticket-tip').innerHTML = $('hero-tip').innerHTML = el.querySelector('.art').innerHTML;
   showPicked();
 });
 radios($('dots'), (el) => {
@@ -40,8 +40,6 @@ radios($('dots'), (el) => {
   root.setProperty('--polish', c.polish);
   root.setProperty('--polish-dark', c.dark);
   root.setProperty('--polish-light', c.light);
-  root.setProperty('--wash', c.wash);
-  root.setProperty('--on-polish', c.on);
   showPicked();
 });
 
@@ -52,18 +50,22 @@ $('open-status').classList.toggle('is-open', status.open);
 document.querySelector(`.hours tr[data-day="${weekday(taipeiNow().date)}"]`)?.classList.add('today');
 
 /* 預約 */
-function service() { return document.querySelector('input[name=service]:checked').value; }
-function wantsStyle() { return ['光療美甲', '美甲設計'].includes(service()); }
+function service() { return document.querySelector('input[name=service]:checked'); }
+function wantsStyle() { return 'pickStyle' in service().dataset; }
 
 function message() {
   const style = wantsStyle() && $('include-style').checked;
   return lineMessage({
-    service: service(), date: state.date, time: state.time,
+    service: service().value, date: state.date, time: state.time,
+    removal: $('needs-removal').checked ? service().dataset.removal : null,
     color: state.color?.name, style: style ? state.style : null,
   });
 }
 
 function renderTicket() {
+  const { removal } = service().dataset;
+  $('with-removal').hidden = !removal;
+  $('removal-name').textContent = removal ?? '';
   $('with-style').hidden = !wantsStyle();
   $('ticket-tip').hidden = !(wantsStyle() && $('include-style').checked);
   $('message').textContent = message();
@@ -151,6 +153,7 @@ async function refresh() {
 
 document.querySelectorAll('input[name=service]').forEach((i) => i.addEventListener('change', renderTicket));
 $('include-style').addEventListener('change', renderTicket);
+$('needs-removal').addEventListener('change', renderTicket);
 
 $('send').addEventListener('click', async () => {
   const text = message();
